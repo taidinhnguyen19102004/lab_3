@@ -1,0 +1,15 @@
+{
+    "model_output": {
+        "anomaly_score": 0.6595,
+        "threshold_used": 0.7558,
+        "is_anomaly": false,
+        "model_version": "iforest_v1"
+    },
+    "event": {
+        "event_type": "NORMAL",
+        "severity": "LOW",
+        "decision": "NO_ALERT",
+        "explanation": "Ki\u1ec3m tra d\u1eef li\u1ec7u c\u1ea3m bi\u1ebfn",
+        "safety_note": "Kh\u00f4ng t\u1ef1 \u0111\u1ed9ng \u0111i\u1ec1u khi\u1ec3n khi anomaly cao"
+    }
+}
